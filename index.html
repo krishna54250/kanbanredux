@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A local-first Kanban board with drag and drop, undo and redo, filters, and dark mode." />
+    <meta name="theme-color" content="#2457c5" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232457c5'/%3E%3Crect x='6' y='7' width='6' height='18' rx='1.5' fill='white'/%3E%3Crect x='13' y='7' width='6' height='12' rx='1.5' fill='white'/%3E%3Crect x='20' y='7' width='6' height='8' rx='1.5' fill='white'/%3E%3C/svg%3E" />
+    <title>Kanban Board</title>
+    <script>
+      try {
+        var saved = JSON.parse(localStorage.getItem('kanban-state'))
+        var dark = saved && saved.ui && typeof saved.ui.dark === 'boolean'
+          ? saved.ui.dark
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      } catch (error) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
