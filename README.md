@@ -57,7 +57,7 @@ After those files are committed, embed them like this:
 Requires Node.js 20 or newer, as declared in `package.json`.
 
 ```bash
-git clone https://github.com/<your-username>/kanbanredux.git
+git clone https://github.com/krishna54250/kanbanredux.git
 cd kanbanredux
 npm install
 ```
@@ -131,7 +131,5 @@ kanbanredux/
 
 ## Links
 
-- GitHub repository: `https://github.com/<your-username>/kanbanredux`
-- Live demo: `https://<your-username>.github.io/kanbanredux/`
-
-Replace `<your-username>` when the repository and demo exist.
+- GitHub repository: https://github.com/krishna54250/kanbanredux
+- Live demo: not published yet. A GitHub Pages site would be `https://krishna54250.github.io/kanbanredux/` after `base` is set to `/kanbanredux/` and Pages is enabled.
